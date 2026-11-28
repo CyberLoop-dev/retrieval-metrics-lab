@@ -9,7 +9,7 @@
 [![Stars](https://img.shields.io/github/stars/CyberLoop-dev/retrieval-metrics-lab?style=social)](https://github.com/CyberLoop-dev/retrieval-metrics-lab/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/CyberLoop-dev/retrieval-metrics-lab)](https://github.com/CyberLoop-dev/retrieval-metrics-lab/commits/main)
 
-<img src="public/assets/mark.svg" width="96" alt="Retrieval Metrics Lab mark">
+<img src="assets/mark.svg" width="96" alt="Retrieval Metrics Lab mark">
 
 </div>
 
