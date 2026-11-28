@@ -1,0 +1,8 @@
+{
+  "name": "retrieval-metrics-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local browser lab for ranking and information-retrieval metrics.",
+  "scripts": {"start": "node server.js", "test": "node --test"}
+}

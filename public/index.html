@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Evaluate ranked retrieval results with precision, recall, MRR and nDCG.">
+  <title>Retrieval Metrics Lab</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top"><div><p class="eyebrow">LOCAL · NO API KEY</p><h1>Retrieval Metrics Lab</h1><p>Measure ranking quality from relevance judgments and ranked document IDs.</p></div><img src="assets/mark.svg" alt="" width="90"></header>
+  <main>
+    <section class="panel"><div class="section-title"><h2>1. Relevance judgments</h2><span>JSON · query → document → grade</span></div>
+      <textarea id="qrels" spellcheck="false">{
+  "q1": {"d1": 3, "d2": 2, "d3": 1},
+  "q2": {"d4": 2, "d5": 1}
+}</textarea>
+    </section>
+    <section class="panel"><div class="section-title"><h2>2. Ranked results</h2><span>JSON · query → ordered document IDs</span></div>
+      <textarea id="rankings" spellcheck="false">{
+  "q1": ["d2", "d9", "d1", "d3"],
+  "q2": ["d5", "d4", "d8"]
+}</textarea>
+      <div class="controls"><label for="k">Cutoff k</label><input id="k" type="number" min="1" max="100" value="3"><button id="run">Evaluate ranking</button><button id="reset" class="quiet">Reset example</button></div>
+    </section>
+    <section class="panel results"><div class="section-title"><h2>3. Results</h2><span id="status">Ready</span></div><div id="output" aria-live="polite"><p class="muted">Run an evaluation to see per-query and macro-average scores.</p></div></section>
+    <p class="footnote">Binary relevance is used for precision/recall/MRR; graded relevance is used for nDCG. Metrics are computed locally in this tab.</p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body></html>
